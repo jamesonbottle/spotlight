@@ -1,0 +1,44 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM64/
+publish/
+artifacts/
+*.log
+*.binlog
+
+## Test and coverage output
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+## WinUI / packaging
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.appx
+*.pfx
+*.snk
+
+## Local data
+*.db
+*.db-shm
+*.db-wal
+
+## IDE / OS
+.idea/
+.vscode/
+*.DotSettings.user
+.DS_Store
+Thumbs.db
